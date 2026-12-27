@@ -1,0 +1,9 @@
+• What is the difference between Continuous Integration, Continuous Delivery, and Continuous Deployment?
+	• What to cover: Continuous Integration automatically builds and tests code on every commit. Continuous Delivery ensures code is always in a deployable state (often requiring manual approval for production), while Continuous Deployment pushes every passing build directly to production without human intervention.
+• What are the four DORA metrics, and why do they matter?
+	• What to cover: Deployment Frequency, Lead Time for Changes, Change Failure Rate, and Mean Time to Recovery (MTTR). Explain how they measure both delivery speed and system stability.
+• What does "Shift Left" mean in DevOps?
+	• What to cover: Moving testing, security scans, and performance checks earlier in the software development lifecycle to catch bugs and vulnerabilities before they reach production.
+
+2. CI/CD & Version Control
+iii  
